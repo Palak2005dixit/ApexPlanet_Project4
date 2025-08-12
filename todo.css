@@ -1,0 +1,64 @@
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header nav {
+  background: #3f82e1d9;
+  color: white;
+  padding: 10px;
+}
+
+header nav a {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.todo-container {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+input[type="text"] {
+  width: 70%;
+  padding: 8px;
+}
+
+button {
+  padding: 8px 12px;
+  background: #c79bf0;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: #e0e0e0;
+  margin: 5px 0;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+li.done {
+  text-decoration: line-through;
+  color: gray;
+}

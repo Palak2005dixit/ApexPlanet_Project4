@@ -1,0 +1,72 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Palak  | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <nav>
+      <div class="logo">Palak Dixit</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Hello, I'm Palak Dixit</h1>
+      <p><span class="Purple">Web Developer | Python Developer | HTML | CSS | Java Script</span></p>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About Me</h2>
+      <div class="about-content">
+        <img src="profile.jpg" alt="Palak's profile photo" />
+        <div><p>I am currently pursuing my bachelor's in Computer Science and Engineering from Krishna Institute of Technology Kanpur and I'm passionate about solving real world problems.</p>
+           <p>My technical proficiency in Python and I also enjoy exploring web development,
+            allowing me to work on creative real-world projects. </p></div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2>Projects</h2>
+      <div class="project-list">
+        <div class="project-card">
+          <h3>To-Do App</h3>
+          <p>This is used to add and remove data from the list.</p>
+          <a href="todo.html">View on GitHub</a>
+        </div>
+        <div class="project-card">
+          <h3>Product Items</h3>
+          <p>The Product Items are shown to view the products and price.</p>
+          <a href="products.html">View on GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required/>
+        <input type="email" name="email" placeholder="Your Email" required/>
+        <textarea name="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Palak Dixit</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

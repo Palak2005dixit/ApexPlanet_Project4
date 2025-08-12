@@ -1,0 +1,96 @@
+/* style.css */
+
+:root {
+  --primary-color: #121133d9;
+  --text-color: #4e88d8;
+  --background: #1c1039;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: var(--background);
+  color: var(--text-color);
+}
+
+header {
+  background:  #3f82e1d9;
+  color: White;
+  padding: 10px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+nav ul li a{
+  text-decoration: none;
+  color: white;
+}
+nav ul li a:hover{
+   color: rgb(7, 7, 39);
+    font-size: 1.2rem;
+} 
+
+}
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background: #def2f1;
+}
+
+.about, .projects, .contact {
+  padding: 40px 20px;
+}
+
+.about-content {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  color: white;
+}
+
+.about-content img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+.project-list {
+  display: grid;
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 15px;
+  border: 1px solid #ddd;
+}
+
+footer {
+  text-align: center;
+  padding: 10px;
+  background:  #3f82e1d9;
+  color: white;
+}
+.Purple{
+  color: purple;
+}
+
+@media (min-width: 768px) {
+  .project-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

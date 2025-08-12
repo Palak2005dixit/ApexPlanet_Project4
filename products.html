@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Palak's Product Listing</title>
+  <link rel="stylesheet" href="products.css"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">← Back to Portfolio</a>
+      <a href="todo.html">Go to To-Do App</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Product Listing</h1>
+    <div class="controls">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="clothes">Clothes</option>
+        <option value="Sweets">Chocolates</option>
+      </select>
+      <select id="sortPrice">
+        <option value="none">Sort By</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+      </select>
+    </div>
+    <div id="productList" class="product-grid"></div>
+  </main>
+
+  <footer>
+    <p>© 2025 Palak Dixit</p>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+</html>
